@@ -1,0 +1,7 @@
+speculate_eval_data.pkl
+speculate_results.tsv
+run.log
+__pycache__/
+*.pyc
+*.pyo
+.env
